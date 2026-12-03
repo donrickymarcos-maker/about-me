@@ -399,7 +399,7 @@ body {
   background-blend-mode: hue;
 }
 .card__picture--2 {
-  background-image: linear-gradient(to right bottom, #e79999, #771a1a), url(../images/percyjoe.jpg);
+  background-image: linear-gradient(to right bottom, #e79999, #771a1a), url(../images/deepcuts.jpg);
   background-blend-mode: hue;
 }
 .card__picture--3 {
